@@ -23,6 +23,6 @@ build = function()
     resolve_dependencies()
   end
   
-  bundle_main_exec("main.lua")
+  bundle_main("main.lua")
 end
 
