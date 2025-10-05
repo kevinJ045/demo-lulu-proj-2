@@ -19,9 +19,9 @@ dependencies = {
 }
 
 build = function()
-  if not exists(".lib/lulib/lib.lulib") then
-    resolve_dependencies()
-  end
+  print("Resolving deps")
+
+  resolve_dependencies()
   
   bundle_main("main.lua")
 end
